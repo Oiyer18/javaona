@@ -1,7 +1,7 @@
-package objektuak.Liburuak;
+package objektuak.objetu3;
 
 public class Main {
-    public static void main(String[]args){
+    public  void main(String[]args){
         Liburuak l1 = new Liburuak();
         Liburuak l2 = new Liburuak();
         Liburuak l3 = new Liburuak();

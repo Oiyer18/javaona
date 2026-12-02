@@ -1,4 +1,4 @@
-package objektuak.Laukizuzena;
+package objektuak.objetu1;
 import java.util.Scanner;
 public class Main {
     public void main(String[]args){

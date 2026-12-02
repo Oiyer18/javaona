@@ -1,4 +1,4 @@
-package objektuak.Bankua;
+package objektuak.objetu2;
 
 public class Main {
     public void main(String[]args){

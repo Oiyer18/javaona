@@ -1,4 +1,4 @@
-package objektuak.Laukizuzena;
+package objektuak.objetu1;
 
 public class Laukizuzenak {
     

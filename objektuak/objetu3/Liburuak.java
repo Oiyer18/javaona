@@ -1,4 +1,4 @@
-package objektuak.Liburuak;
+package objektuak.objetu3;
 
 public class Liburuak {
     String izenburua, egilea;

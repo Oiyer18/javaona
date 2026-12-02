@@ -1,4 +1,4 @@
-package objektuak.Bankua;
+package objektuak.objetu2;
 
 public class Kontuak {
     String titularra;
