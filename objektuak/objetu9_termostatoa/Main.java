@@ -2,7 +2,7 @@ package objektuak.objetu9_termostatoa;
 import java.util.Scanner;
 public class Main {
     public void main(String[]args){
-        double tempMax, tempMin, tenperatura;
+        double tempMax, tempMin;
         Scanner sc= new Scanner(System.in);
         System.out.println("Sartu tenperatura maximoa:");
         tempMax=sc.nextDouble();
