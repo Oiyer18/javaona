@@ -17,4 +17,7 @@ public class Liburua {
     public Idazlea getIdazle(){
         return idazlea;
     }
+    public String getIzenburu(){
+        return izenburu;
+    }
 }
