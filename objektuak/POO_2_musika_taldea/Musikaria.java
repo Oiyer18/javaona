@@ -17,6 +17,9 @@ public class Musikaria {
     public void setAdina(int adina){
         this.adina=adina;
     }
+    public int getAdina(){
+        return adina;
+    }
     public String getIzena(){
         return izena;
     }

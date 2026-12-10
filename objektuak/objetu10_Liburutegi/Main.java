@@ -2,7 +2,6 @@ package objektuak.objetu10_Liburutegi;
 
 import java.util.ArrayList;
 
-import javax.print.attribute.standard.OrientationRequested;
 
 public class Main {
     public void main(String[]args){

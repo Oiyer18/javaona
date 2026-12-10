@@ -3,11 +3,12 @@ package objektuak.objetua_ikaslea;
 public class Ikaslea {
     private String izena,abizena;
     private double nota;
-
+    private static int kopuruatotala=0;
     public Ikaslea(String izena, String abizena, double nota){
         this.izena=izena;
         this.abizena=abizena;
         setNota(nota);
+        kopuruatotala++;
     }
     public void setNota(double nota){
         this.nota=nota;
@@ -33,4 +34,7 @@ public class Ikaslea {
             return false;
         }
     }
+   public static int getKopurua(){
+    return kopuruatotala;
+   }
 }

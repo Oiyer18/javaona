@@ -21,6 +21,7 @@ public class Main {
         Ikasleak.add(ik1);
         Ikasleak.add(ik2);
         Ikasleak.add(ik3);
+        System.out.println("Ikasle kopuru totala: "+ Ikaslea.getKopurua());
         for(int i=0;i<Ikasleak.size();i++){
             System.out.println(Ikasleak.get(i).toString());
         }

@@ -8,9 +8,8 @@ public class Liburutegia {
         Liburutegia(String izena){
             this.izena=izena;
             this.liburuak= new ArrayList<>();
-        }
+        } 
 
-    
     public void gehituLiburua(Liburua l1){
         liburuak.add(l1);
     }
@@ -21,7 +20,7 @@ public class Liburutegia {
     }
     public Integer liburuaBilatu(String izenburua){
         for(int i=0;i<liburuak.size();i++){
-            if(liburuak.get(i).getIzenburu()==izenburua){
+            if(liburuak.get(i).getIzenburu().equals(izenburua)){
                
                 return i+1;
             }

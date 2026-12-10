@@ -17,7 +17,7 @@ public class Musikataldea {
     }
     public void musikariakErakutsi(){
         for(int i=0;i<Musikariak.size();i++){
-            System.out.println((i+1)+". Musikaria: "+Musikariak.get(i).getIzena()+" instrumentua: "+Musikariak.get(i).getInstrumentua());
+            System.out.println((i+1)+". Musikaria: "+Musikariak.get(i).getIzena()+" instrumentua: "+Musikariak.get(i).getInstrumentua()+" Adina: "+Musikariak.get(i).getAdina());
         }
     }
     public void instrumentuagatikBilatu(String instrumentua){
