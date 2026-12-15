@@ -62,7 +62,7 @@ public class Main {
                 break;
                 case 6:
                     System.out.println("Sartu espeziea (0-4) zenbakia");
-                    int espezie = sc.nextInt();
+                    int espezie = sc.nextInt    ();
                     bab.espeziekoAnimaliakErakutsi(espezie);
                 break;
                 case 0:
