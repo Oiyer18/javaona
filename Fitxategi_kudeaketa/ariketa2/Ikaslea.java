@@ -8,7 +8,7 @@ public class Ikaslea {
     public Ikaslea(String izena, String abizena, int adina, double nota) {
         setAbizena(abizena);
         setAdina(adina);
-        setIzena(abizena);
+        setIzena(izena);
         setNota(nota);
     }
 
@@ -46,8 +46,7 @@ public class Ikaslea {
 
     @Override
     public String toString() {
-        System.out.println(
-                "Izena: " + getIzena() + " Abizena: " + getAbizena() + " Adina: " + getAdina() + " Nota: " + getNota());
+      
         return "Izena: " + getIzena() + " Abizena: " + getAbizena() + " Adina: " + getAdina() + " Nota: " + getNota();
     }
 }
