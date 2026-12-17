@@ -6,7 +6,7 @@ public class Main {
         Prozesadorea p2 = new Prozesadorea("Ryzen", "top", 20);
         Prozesadorea p3 = new Prozesadorea("Intel", "tope", 10);
         Ordenagailua o1 = new Ordenagailua("Huawei", "pixel", p1);
-        Ordenagailua o2 = new Ordenagailua("Apple", "pro", p1);
+        Ordenagailua o2 = new Ordenagailua("Apple", "pro", p2);
         System.out.println("1. ordenagailua:");
         o1.informazioaErakutsi();
         System.out.println("2.ordenagailua:");

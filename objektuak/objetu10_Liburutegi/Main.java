@@ -1,6 +1,5 @@
 package objektuak.objetu10_Liburutegi;
 
-import java.util.ArrayList;
 
 
 public class Main {

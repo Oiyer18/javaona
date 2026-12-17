@@ -2,6 +2,8 @@ package objektuak.objetua_ikaslea;
 
 import java.util.ArrayList;
 
+
+
 public class Main {
     public void main(String[]args){
         Ikaslea ik1 = new Ikaslea("oier","bocos",5);

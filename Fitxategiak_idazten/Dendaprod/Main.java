@@ -1,8 +1,6 @@
 package Fitxategiak_idazten.Dendaprod;
 import java.io.*;
 import java.util.ArrayList;
-import java.util.Scanner;
-
 public class Main {
     public void main(String[]args){
         ArrayList<Produktua> prod = new ArrayList<>();
