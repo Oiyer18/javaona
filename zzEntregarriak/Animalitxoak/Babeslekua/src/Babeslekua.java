@@ -54,7 +54,7 @@ public class Babeslekua {
         }
     }
     public void esportatuJson(){
-        File json = new File("src/fitxategiak/animaliak_json");
+        File json = new File("src/fitxategiak/animaliak.json");
         Gson gson = new GsonBuilder().setPrettyPrinting().create();
         try{
             FileWriter fw = new FileWriter(json);

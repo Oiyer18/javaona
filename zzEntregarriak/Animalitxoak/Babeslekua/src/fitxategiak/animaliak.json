@@ -1,0 +1,37 @@
+[
+  {
+    "izena": "Milo",
+    "espeziea": 0,
+    "adoptatua": false
+  },
+  {
+    "izena": "Nala",
+    "espeziea": 1,
+    "adoptatua": false
+  },
+  {
+    "izena": "Pipo",
+    "espeziea": 2,
+    "adoptatua": true
+  },
+  {
+    "izena": "Tortuga",
+    "espeziea": 3,
+    "adoptatua": false
+  },
+  {
+    "izena": "Max",
+    "espeziea": 0,
+    "adoptatua": false
+  },
+  {
+    "izena": "Lili",
+    "espeziea": 1,
+    "adoptatua": true
+  },
+  {
+    "izena": "sndoni",
+    "espeziea": 3,
+    "adoptatua": false
+  }
+]
